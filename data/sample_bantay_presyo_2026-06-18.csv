@@ -1,0 +1,100 @@
+﻿date,province,municipality,market,commodity_group,commodity,specification,unit,low_price,high_price,prevailing_price,average_price,item_type,price_range,has_price_variation
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Imported Commercial Rice,Glutinous White,,kg,55.0,65.0,60.0,60.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Imported Commercial Rice,Japonica,,kg,56.0,57.0,56.5,56.5,Food,1.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Imported Commercial Rice,Premium 5% Broken,,kg,50.0,62.0,50.0,56.0,Food,12.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Local Commercial Rice,Other Special Rice White Rice,,kg,52.0,60.0,56.0,56.2,Food,8.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Local Commercial Rice,Premium 5% Broken,,kg,54.0,59.0,57.0,57.0,Food,5.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Local Commercial Rice,Well Milled 1-19% Bran Streak,,kg,52.0,56.0,53.0,53.5,Food,4.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Local Commercial Rice,Regular Milled 20-40% Bran Streak,,kg,48.0,48.0,48.0,48.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Local Commercial Rice,Red Rice,,kg,65.0,75.0,70.0,70.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Local Commercial Rice,Black Rice,,kg,70.0,80.0,75.0,75.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Corn,Corn Grits White,Food Grade,kg,53.0,59.0,56.0,56.0,Food,6.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Legumes,Mungbean,,kg,100.0,120.0,120.0,113.33,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fish,"Bangus, Large",Large (1-2 pcs),kg,220.0,220.0,220.0,220.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fish,Bonito (Frigate Tuna),,kg,120.0,120.0,120.0,120.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fish,"Galunggong, Local","Male, Medium (12-14 pcs/kg)",kg,180.0,200.0,180.0,186.67,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fish,"Squid (Pusit Bisaya), Local",Medium,kg,150.0,160.0,155.0,155.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fish,"Tambakol (Yellow-Fin Tuna), Local","Medium, Fresh or Chilled",kg,240.0,240.0,240.0,240.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fish,Tilapia,Medium (5-6 pcs/kg),kg,160.0,160.0,160.0,160.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Beef Rump,Lean Meat/Tapadera,kg,500.0,500.0,500.0,500.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Beef Brisket,Meat w/ Bones,kg,400.0,400.0,400.0,400.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Pork Ham (Kasim),Lean Meat/Tapadera,kg,380.0,380.0,380.0,380.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Pork Belly (Liempo),Liempo,kg,380.0,380.0,380.0,380.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Porkchop,,kg,380.0,380.0,380.0,380.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Pork Ribs,,kg,350.0,350.0,350.0,350.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock Meat Products,Pork Pata (Hind),,kg,300.0,300.0,300.0,300.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Meat Products,Whole Chicken,Fully Dressed,kg,200.0,200.0,200.0,200.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Meat Products,Chicken Breast,,kg,220.0,230.0,220.0,224.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Meat Products,Chicken Thigh,,kg,220.0,230.0,220.0,224.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Meat Products,Chicken Wings,,kg,220.0,230.0,220.0,222.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Meat Products,Chicken Drumstick,,kg,220.0,230.0,220.0,224.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Eggs,"Chicken Egg White, Pewee",,pc,6.0,6.0,6.0,6.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Eggs,"Chicken Egg White, Small",,pc,7.0,7.5,7.0,7.19,Food,0.5,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Eggs,"Chicken Egg White, Medium",,pc,7.5,8.5,8.0,8.0,Food,1.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Eggs,"Chicken Egg White, Large",,pc,8.0,9.0,9.0,8.69,Food,1.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Eggs,"Chicken Egg White, Extra Large",,pc,9.0,10.0,9.38,9.44,Food,1.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Poultry Eggs,"Chicken Egg White, Jumbo",,pc,10.0,10.5,10.25,10.25,Food,0.5,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Lowland Vegetables,Ampalaya,4-5 pcs/kg,kg,60.0,95.0,60.0,71.25,Food,35.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Lowland Vegetables,Eggplant,3-4 Small Bundles,kg,50.0,60.0,60.0,57.5,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Lowland Vegetables,Native Pechay,3-4 Small Bundles,kg,100.0,150.0,125.0,124.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Lowland Vegetables,Pole Sitao,3-4 Small Bundles,kg,40.0,60.0,50.0,50.0,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Lowland Vegetables,Squash,Suprema Variety,kg,40.0,50.0,40.0,44.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Lowland Vegetables,Tomato,15-18 pcs/kg,kg,50.0,90.0,60.0,68.0,Food,40.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,"Broccoli, Local",Medium (8-10 cm diameter/bunch hd),kg,300.0,350.0,325.0,325.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,"Cauliflower, Local",Medium (8-10 cm diameter/bunch hd),kg,250.0,300.0,275.0,275.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Cabbage (Scorpio),750 gm - 1 kg/head,kg,80.0,100.0,100.0,96.0,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,"Carrots, Local",8-10 pcs/kg,kg,80.0,150.0,120.0,120.0,Food,70.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Celery,Medium (501-800 g),kg,400.0,400.0,400.0,400.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Chayote,Medium (301-400 g),kg,30.0,50.0,50.0,43.75,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,"Habichuelas/Baguio Beans, Local",,kg,100.0,150.0,125.0,125.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Pechay Baguio,,kg,80.0,130.0,100.0,102.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Lettuce (Iceberg),Medium (301-450 cm diameter/bunch hd),kg,250.0,250.0,250.0,250.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,"White Potato, Local",10-12 pcs/kg,kg,100.0,150.0,130.0,128.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Cucumber,,kg,50.0,70.0,65.0,62.0,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Okra,,kg,40.0,80.0,80.0,62.0,Food,40.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Highland Vegetables,Bottle Gourd (Upo),,kg,60.0,60.0,60.0,60.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Spices,"Chilli (Red), Local Labuyo",,kg,250.0,300.0,300.0,283.33,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Spices,"Garlic, Imported",,kg,120.0,160.0,140.0,142.0,Food,40.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Spices,"Ginger, Local","Fairly well-matured, Medium (150-300 gm)",kg,100.0,150.0,135.0,128.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Spices,"Red Onion, Local",13-15 pcs/kg,kg,100.0,150.0,115.0,122.0,Food,50.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Spices,"White Onion, Imported",,kg,120.0,190.0,160.0,160.0,Food,70.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Spices,Sweet Pepper,,kg,220.0,250.0,250.0,244.0,Food,30.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Avocado,,kg,120.0,130.0,130.0,126.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Banana (Lakatan),8-10 pcs/kg,kg,50.0,60.0,60.0,58.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Banana (Latundan),10-12 pcs/kg,kg,30.0,40.0,40.0,38.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Banana (Cardava),,kg,30.0,35.0,30.0,31.25,Food,5.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Calamansi,,kg,40.0,60.0,60.0,55.0,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Mango (Carabao),"Ripe, 3-4 pcs/kg",kg,100.0,130.0,115.0,116.0,Food,30.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Papaya,"Solo, Ripe, 2-3 pcs/kg",kg,50.0,50.0,50.0,50.0,Food,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Pomelo,,kg,100.0,120.0,120.0,115.0,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fruits,Watermelon,,kg,30.0,60.0,45.0,45.0,Food,30.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Rootcrops,Sweet Potato,,kg,50.0,60.0,50.0,52.5,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Other Basic Commodities,Sugar (Refined),,kg,80.0,90.0,85.0,85.0,Food,10.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Other Basic Commodities,Sugar (Brown),,kg,60.0,80.0,70.0,70.0,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Other Basic Commodities,Cooking Oil (Palm),1 Liter/bottle,L,100.0,120.0,120.0,112.5,Food,20.0,True
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Hog Booster,,kg,1830.0,1830.0,1830.0,1830.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Hog Pre-Starter,,kg,1715.0,1715.0,1715.0,1715.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Hog Starter,,kg,2065.0,2065.0,2065.0,2065.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Hog Grower,,kg,1940.0,1940.0,1940.0,1940.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Hog Finisher,,kg,1865.0,1865.0,1865.0,1865.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Lactating,,kg,1920.0,1920.0,1920.0,1920.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Gestating,,kg,1735.0,1735.0,1735.0,1735.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Chick Booster,,kg,2220.0,2220.0,2220.0,2220.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Chick Pre-Starter,,kg,2000.0,2000.0,2000.0,2000.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Chick Starter,,kg,1945.0,1945.0,1945.0,1945.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Livestock & Poultry Feeds,Chick Grower,,kg,1895.0,1895.0,1895.0,1895.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fertilizer,Urea (46-0-0),,bag,2820.0,2820.0,2820.0,2820.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fertilizer,Ammonium Sulfate (21-0-0),,bag,1500.0,1500.0,1500.0,1500.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fertilizer,Complete (14-14-14),,bag,2200.0,2200.0,2200.0,2200.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fertilizer,Muriate of Potash (0-0-60),,bag,1750.0,1750.0,1750.0,1750.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Insecticide,Arrow,,L,410.0,410.0,410.0,410.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Insecticide,Brodan,,L,530.0,530.0,530.0,530.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Insecticide,Bull's Eye,,L,400.0,400.0,400.0,400.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Insecticide,Vindex Plus,,L,950.0,950.0,950.0,950.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Insecticide,Cymbush,,L,530.0,530.0,530.0,530.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Fungicide,Dithane,,kg,735.0,735.0,735.0,735.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Molluscide,Parakuhol,,L,1070.0,1070.0,1070.0,1070.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Molluscide,Bayluscide,,L,1370.0,1370.0,1370.0,1370.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Molluscide,Surekill,,box,1120.0,1120.0,1120.0,1120.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Molluscide,Primalex,,box,750.0,750.0,750.0,750.0,Farm input,0.0,False
+2026-06-18,Agusan del Sur,San Francisco,San Francisco Public Market,Rodenticide,Zinc Phosphide,,gram,20.0,20.0,20.0,20.0,Farm input,0.0,False
